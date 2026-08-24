@@ -1,0 +1,110 @@
+.page-container {
+  padding: 24px;
+  background-color: #030712;
+  color: #ffffff;
+  min-height: calc(100vh - 120px);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-header h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.page-header p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.btn-primary {
+  background-color: #39a900;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.table-card {
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.custom-table th {
+  background-color: #0b1120;
+  color: #94a3b8;
+  padding: 12px 16px;
+  font-weight: 600;
+  border-bottom: 1px solid #1f2937;
+}
+
+.custom-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #1f2937;
+  color: #e2e8f0;
+}
+
+.code-text {
+  font-family: monospace;
+  color: #38bdf8;
+}
+
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.status-pill.disponible, .status-pill.aprobado {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+}
+
+.status-pill.en-uso, .status-pill.pendiente {
+  background-color: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+}
+
+.status-pill.mantenimiento, .status-pill.en-revisión {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+}
+
+.tag-priority.alta {
+  color: #f87171;
+  font-weight: bold;
+}
+
+.tag-priority.media {
+  color: #fbbf24;
+  font-weight: bold;
+}
+
+.btn-action {
+  background: none;
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 11px;
+}

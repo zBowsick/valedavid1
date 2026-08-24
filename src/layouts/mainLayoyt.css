@@ -1,0 +1,11 @@
+.main-layout {
+  min-height: 100vh;
+  background-color: #f5f7f6;
+}
+
+.main-content {
+  width: 100%;
+  min-height: calc(100vh - 120px);
+  padding: 30px;
+  box-sizing: border-box;
+}
